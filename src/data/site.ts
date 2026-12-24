@@ -155,7 +155,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
       eyebrow: "巴西帕拉伊巴州 | 大西洋南岸的河海交汇沙滩",
       headline: "Praia Bela - Pitimbu",
       summary:
-        "本站以非盈利景点科普为目标，聚焦 Praia Bela 的地理位置、河海生态、交通方式与现场照片，不承载预订、促销或商业背书。",
+        "本站提供独立的景点科普信息，聚焦 Praia Bela 的地理位置、河海生态、交通方式与现场照片，不承载预订、促销或商业背书。",
       ratingLabel: "Google 评分",
       typeLabel: "类型",
       addressLabel: "地址",
@@ -425,7 +425,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     editorial: {
       title: "编辑说明",
       body:
-        "本站以非盈利景点科普为目标，因此页面优先提供位置、环境语境、交通方式、现场照片与官方资料，而不是商业导流、价格刺激或夸张宣传语。",
+        "本站提供独立的景点科普信息，因此页面优先提供位置、环境语境、交通方式、现场照片与官方资料，而不是商业导流、价格刺激或夸张宣传语。",
     },
     links: {
       title: "官方延伸链接",
@@ -467,7 +467,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     footer: {
       copyright: "© 2026 Praia Bela - Pitimbu 指南 · 保留所有权利。",
       disclaimer:
-        "本网站是一个独立的第三方非盈利科普指南项目，我们与巴西政府或任何官方机构均无隶属关系。",
+        "本网站是一个独立的第三方旅游科普指南，我们与巴西政府或任何官方机构均无隶属关系。",
       mapsLabel: "Google Maps →",
     },
   },
@@ -488,7 +488,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
       eyebrow: "Paraíba, Brazil | A river-meets-sea beach on the South Coast",
       headline: "Praia Bela - Pitimbu",
       summary:
-        "This is a non-profit educational guide to Praia Bela. It focuses on the beach's geography, river-and-sea ecology, how to get there, and on-site photos, without bookings, promotions, or commercial endorsements.",
+        "This is an independent educational guide to Praia Bela. It focuses on the beach's geography, river-and-sea ecology, how to get there, and on-site photos, without bookings, promotions, or commercial endorsements.",
       ratingLabel: "Google rating",
       typeLabel: "Type",
       addressLabel: "Address",
@@ -758,7 +758,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     editorial: {
       title: "Editorial note",
       body:
-        "As a non-profit attraction guide, this site prioritizes location, environmental context, transport, on-site photos, and official references over booking prompts or promotional language.",
+        "As an independent attraction guide, this site prioritizes location, environmental context, transport, on-site photos, and official references over booking prompts or promotional language.",
     },
     links: {
       title: "Official reference links",
@@ -800,7 +800,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     footer: {
       copyright: "© 2026 Praia Bela - Pitimbu Guide. All rights reserved.",
       disclaimer:
-        "This website is an independent third-party non-profit educational guide project and has no institutional affiliation with the Government of Brazil or any official authority.",
+        "This website is an independent third-party educational guide project and has no institutional affiliation with the Government of Brazil or any official authority.",
       mapsLabel: "Google Maps →",
     },
   },
@@ -821,7 +821,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
       eyebrow: "Paraíba, Brasile | Una spiaggia dove fiume e mare si incontrano",
       headline: "Praia Bela - Pitimbu",
       summary:
-        "Questa è una guida divulgativa non profit su Praia Bela. Si concentra sulla geografia della spiaggia, sull'ecologia di fiume e mare, su come arrivarci e sulle foto dal posto, senza prenotazioni, promozioni o endorsement commerciali.",
+        "Questa è una guida divulgativa indipendente su Praia Bela. Si concentra sulla geografia della spiaggia, sull'ecologia di fiume e mare, su come arrivarci e sulle foto dal posto, senza prenotazioni, promozioni o endorsement commerciali.",
       ratingLabel: "Valutazione Google",
       typeLabel: "Tipo",
       addressLabel: "Indirizzo",
@@ -1091,7 +1091,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     editorial: {
       title: "Nota editoriale",
       body:
-        "Come guida non profit, il sito privilegia posizione, contesto ambientale, trasporti, foto dal posto e riferimenti ufficiali rispetto a linguaggio commerciale o inviti alla prenotazione.",
+        "Come guida indipendente, il sito privilegia posizione, contesto ambientale, trasporti, foto dal posto e riferimenti ufficiali rispetto a linguaggio commerciale o inviti alla prenotazione.",
     },
     links: {
       title: "Link ufficiali di riferimento",
@@ -1133,7 +1133,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     footer: {
       copyright: "© 2026 Guida Praia Bela - Pitimbu. Tutti i diritti riservati.",
       disclaimer:
-        "Questo sito è un progetto indipendente, non profit e divulgativo di terza parte; non ha alcun rapporto istituzionale con il governo brasiliano o con enti ufficiali.",
+        "Questo sito è un progetto indipendente e divulgativo di terza parte; non ha alcun rapporto istituzionale con il governo brasiliano o con enti ufficiali.",
       mapsLabel: "Google Maps →",
     },
   },
@@ -1788,7 +1788,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     editorial: {
       title: "Nota editorial",
       body:
-        "Como guia de divulgação turística sem fins lucrativos, o site prioriza orientação, contexto ambiental, formas de chegar, fotos do local e referências oficiais acima da linguagem comercial.",
+        "Como guia de divulgação turística independente, o site prioriza orientação, contexto ambiental, formas de chegar, fotos do local e referências oficiais acima da linguagem comercial.",
     },
     links: {
       title: "Links oficiais de referência",
@@ -1830,7 +1830,7 @@ export const contentByLocale: Record<Locale, PageContent> = {
     footer: {
       copyright: "© 2026 Guia Praia Bela - Pitimbu. Todos os direitos reservados.",
       disclaimer:
-        "Este site é um projeto independente, sem fins lucrativos e de divulgação de terceiros; não tem relação institucional com o Governo do Brasil nem com qualquer entidade oficial.",
+        "Este site é um projeto independente e de divulgação de terceiros; não tem relação institucional com o Governo do Brasil nem com qualquer entidade oficial.",
       mapsLabel: "Google Maps →",
     },
   },

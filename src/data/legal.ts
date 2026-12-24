@@ -295,7 +295,7 @@ export const legalContentByLocale: Record<Locale, LegalLocaleContent> = {
           title: "How we use your information",
           bullets: [
             "To improve site structure, multilingual usability, and overall content quality.",
-            "To analyze traffic sources, browsing patterns, and page performance for non-commercial editorial optimization.",
+            "To analyze traffic sources, browsing patterns, and page performance to improve editorial content.",
             "To respond to questions, correction requests, copyright notices, or other lawful communications.",
             "To comply with legal, security, or record-keeping obligations where applicable.",
           ],
@@ -486,7 +486,7 @@ export const legalContentByLocale: Record<Locale, LegalLocaleContent> = {
           title: "Come usiamo le informazioni",
           bullets: [
             "Per migliorare struttura, usabilita multilingue e qualita dei contenuti.",
-            "Per analizzare origini del traffico, modelli di visita e rendimento delle pagine in chiave editoriale non commerciale.",
+            "Per analizzare origini del traffico, modelli di visita e rendimento delle pagine per migliorare i contenuti editoriali.",
             "Per rispondere a domande, richieste di correzione, notifiche di copyright o altre comunicazioni lecite.",
             "Per adempiere a obblighi legali, di sicurezza o conservazione dei registri se applicabili.",
           ],
@@ -675,7 +675,7 @@ export const legalContentByLocale: Record<Locale, LegalLocaleContent> = {
           title: "Como usamos su informacion",
           bullets: [
             "Para mejorar la estructura del sitio, la experiencia multilingue y la calidad general del contenido.",
-            "Para analizar origenes de trafico, patrones de uso y rendimiento de paginas con fines editoriales no comerciales.",
+            "Para analizar origenes de trafico, patrones de uso y rendimiento de paginas para mejorar el contenido editorial.",
             "Para responder consultas, solicitudes de correccion, avisos de copyright u otras comunicaciones licitas.",
             "Para cumplir obligaciones legales, de seguridad o de conservacion cuando corresponda.",
           ],
